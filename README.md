@@ -3,10 +3,23 @@
 Sistema HTA (HTML Application) para sorteios e controle de ranking no CampeANATO.
 
 ## Estrutura
-- Sorteador.hta - Tela do projetor (sorteio de temas/números)
-- Painel.hta - Painel de controle (grupos, pontos, cronômetro)
-- SONS/ - Arquivos de áudio
+- Sorteador.hta - Tela do projetor (sorteio de temas/nÃºmeros)
+- Painel.hta - Painel de controle (grupos, pontos, cronÃ´metro)
+- SONS/ - Arquivos de Ã¡udio
   - som da roleta girando.wav
-  - pergunta_trunc.wav / sino.wav (sino nos últimos 2 segundos)
-- playsound.exe - Helper para reprodução de áudio
+  - pergunta_trunc.wav / sino.wav (sino nos Ãºltimos 2 segundos)
+- playsound.exe - Helper para reproduÃ§Ã£o de Ã¡udio
 - TOPICOS/, NUMEROS/, FUNDO/ - Imagens
+
+## VersÃ£o em Python
+
+A pasta `CampeANATO-Python/` contÃ©m a versÃ£o traduzida para **Python 3 + PyQt5**, com o projetor e o painel no mesmo aplicativo.
+
+### Como rodar
+- Windows: execute `CampeANATO-Python\rodar.bat`
+- Linux: execute `CampeANATO-Python/rodar.sh`
+- Manual:
+  ```bash
+  pip install -r CampeANATO-Python/requirements.txt
+  python CampeANATO-Python/sorteador.py
+  ```

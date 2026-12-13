@@ -10,6 +10,8 @@ _erros.log
 _painel.lock
 *.tmp
 *.bak
+__pycache__/
+*.pyc
 ~*
 Thumbs.db
 Desktop.ini

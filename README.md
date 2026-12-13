@@ -31,10 +31,3 @@ Ao abrir, o projetor vai para a segunda tela (se houver) e o painel fica na tela
   - `nomes_tipos.txt` — nomes opcionais dos temas
 
 Os arquivos `progresso.txt`, `ranking.txt` e `_som_mudo.txt` são criados/atualizados automaticamente durante o uso.
-
-## Versão original (HTA)
-
-A versão antiga em HTA (Windows) foi preservada na branch
-[`original-hta`](https://github.com/Rafael-Behling/Sorteador-Medicina-UFFS---Chapeco/tree/original-hta)
-e na tag
-[`v1.0-hta`](https://github.com/Rafael-Behling/Sorteador-Medicina-UFFS---Chapeco/tree/v1.0-hta).

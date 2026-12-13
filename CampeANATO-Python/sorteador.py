@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""CampeANATO - Sorteador de temas/números e painel de ranking (PyQt5)."""
+
 import html
 import random
 import re

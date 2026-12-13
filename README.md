@@ -1,20 +1,18 @@
-# CampeANATO - Sorteador e Painel
+# CampeANATO - Sorteador e Painel (Python)
 
-Sistema de sorteios e controle de ranking do CampeANATO, com duas versões:
+Versão em **Python + PyQt5** do sorteador de temas/números e do painel de ranking do CampeANATO.
 
-- **Python + PyQt5** (`CampeANATO-Python/`) — projetor e painel no mesmo aplicativo, roda no Windows e no Linux.
-- **HTA** (`Sorteador.hta` e `Painel.hta`) — versão original, exclusiva para Windows.
+## Requisitos
 
-## Versão em Python (PyQt5)
-
-### Requisitos
 - Python 3.8 ou superior
 - PyQt5
 
-### Como rodar
+## Como rodar
+
 - **Windows:** execute `CampeANATO-Python\rodar.bat`
 - **Linux:** execute `CampeANATO-Python/rodar.sh`
 - **Manual:**
+
   ```bash
   pip install -r CampeANATO-Python/requirements.txt
   python CampeANATO-Python/sorteador.py
@@ -22,22 +20,21 @@ Sistema de sorteios e controle de ranking do CampeANATO, com duas versões:
 
 Ao abrir, o projetor vai para a segunda tela (se houver) e o painel fica na tela principal.
 
-Os arquivos `progresso.txt` (sorteios já feitos), `ranking.txt` (grupos e pontos) e `_som_mudo.txt` são criados/atualizados automaticamente dentro de `CampeANATO-Python/`.
-
-## Versão original (HTA)
-
-Feita para Windows, iniciada por `Iniciar.bat`. Mantida como referência/alternativa.
-
 ## Estrutura
 
-- `CampeANATO-Python/` — versão em Python
+- `CampeANATO-Python/`
   - `sorteador.py` — aplicativo (projetor + painel)
   - `TOPICOS/`, `NUMEROS/`, `FUNDO/` — imagens
   - `SONS/` — áudios
   - `rodar.bat`, `rodar.sh` — atalhos para executar
   - `requirements.txt` — dependências
-- `Sorteador.hta` — tela do projetor (versão original)
-- `Painel.hta` — painel de controle (versão original)
-- `SONS/` — áudios da versão HTA
-- `playsound.exe` — helper de áudio da versão HTA
-- `TOPICOS/`, `NUMEROS/`, `FUNDO/` — imagens da versão HTA
+  - `nomes_tipos.txt` — nomes opcionais dos temas
+
+Os arquivos `progresso.txt`, `ranking.txt` e `_som_mudo.txt` são criados/atualizados automaticamente durante o uso.
+
+## Versão original (HTA)
+
+A versão antiga em HTA (Windows) foi preservada na branch
+[`original-hta`](https://github.com/Rafael-Behling/Sorteador-Medicina-UFFS---Chapeco/tree/original-hta)
+e na tag
+[`v1.0-hta`](https://github.com/Rafael-Behling/Sorteador-Medicina-UFFS---Chapeco/tree/v1.0-hta).
